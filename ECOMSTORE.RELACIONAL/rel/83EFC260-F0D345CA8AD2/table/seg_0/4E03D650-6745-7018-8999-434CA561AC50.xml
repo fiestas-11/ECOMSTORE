@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4E03D650-6745-7018-8999-434CA561AC50" name="Envio">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:14 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>73A9EA0C-C841-2B0C-A59B-2D346892AA98</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_envio" id="A3103BB0-B176-9A9C-9020-1ABD63B26402">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>CC3B5108-776C-5007-CE05-75232102C56E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>6A400EF6-ED40-68B2-8C20-B50E63C50D9A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_pedido" id="29902E14-6FE8-E2F0-44C4-B3E16824D472">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>CB710335-5BD5-08A3-7FF2-9DF137C93C00</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>6A400EF6-ED40-68B2-8C20-B50E63C50D9A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="02836414-EAB9-E754-AFBD-8ADA7A4DF493" referredColumn="F840EE04-7250-5131-0687-6B994698782E"/>
+</associations>
+</Column>
+<Column name="id_metodo" id="66473FAA-9CCF-9627-9BC8-C9716BEDFC13">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>A40F6D38-DB71-E3D8-D3A4-B3F45A122A92</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>6A400EF6-ED40-68B2-8C20-B50E63C50D9A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="44B21DE7-B5A3-84D5-AC54-4175603D8D1F" referredColumn="03766DE6-6949-8C0B-E60A-A644E096317E"/>
+</associations>
+</Column>
+<Column name="estado_envio" id="48EFBB76-766F-C248-CE8E-CA985CB13FB9">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>C0AC7DC0-4898-46FB-D7F1-57478A82D855</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>BB37223B-EE1F-68F6-C6FE-C002EAD2B1A9</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_envio" id="DA0BAC84-BD03-D637-9E78-A2408E38E148">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>ED8503A5-E745-86C1-839B-6DC4C5837877</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>2BA74806-E5BA-F89F-3FEC-BA91A9F64FD1</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C8ADD5DF-E068-1200-BAAF-50D46B815F1D" name="Envio_PK">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>30581FFC-93E7-3EBC-48C0-4CFE84DF8166</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A3103BB0-B176-9A9C-9020-1ABD63B26402"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1DD919DF-456A-8FD1-5811-91946C550785" name="Envio_Metodo_Envio_FK">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="66473FAA-9CCF-9627-9BC8-C9716BEDFC13"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4CE45886-9B07-459F-1A59-400F905FAD46" name="Envio_Pedido_FK">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="29902E14-6FE8-E2F0-44C4-B3E16824D472"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

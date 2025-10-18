@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Producto" directorySegmentName="seg_0" id="F1C7BF05-25AB-56F3-1B7F-E4C4021A7445">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="precio" id="0C004F95-EF3F-B9AF-6068-90132076F13B">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nombre" id="2346E153-E3B7-8E34-049D-48F7CE80C86E">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_producto" id="7ABF4101-A0AA-235D-A2EA-5958B7C81871">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_categoria" id="8C74B74A-9E7D-87E4-6007-727C4BCAF072">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_proveedor" id="D2EA56F7-FC25-684F-D0DB-7585C6F91C71">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Producto_Proveedor_FK" id="65B7D5F3-9715-33B5-53F6-01962A92527E">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Producto_Categoria_Producto_FK" id="FFEEA02C-4BD5-C89F-3493-64A2D1C26760">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Producto_PK" id="205B4AAF-3DA9-D68C-3430-A4B8988F9DC8">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="73669658-94AD-D7EE-B079-C9981F679719" name="Proveedor">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>B94FBA02-5DC1-D2B9-EADF-6C6EEA6B5832</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_proveedor" id="5EC4E410-E363-A390-3150-96FF08390A85">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>28C1E041-D8BC-F1F0-E34F-7948318F3A55</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>6A400EF6-ED40-68B2-8C20-B50E63C50D9A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="7E15B4F7-313C-9D7C-A07E-9D0B57F7B77E">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>125CB3EC-2FED-3438-907D-DC9703FC9B9D</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>DCC7AC70-24A0-BE8A-3D2B-62D5C8A8CCBE</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="D6D02BF7-3683-4167-4449-43D471887E39">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>95F1C1CC-0459-F523-E749-01816096AF14</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C1B5AF66-C436-57FF-89A2-C1158F705E1B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="correo" id="C471A51E-67E8-EA44-3D12-6FF5D2033CAD">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>F7C2DC56-057A-BF50-B147-C452D4F03FC1</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>DCC7AC70-24A0-BE8A-3D2B-62D5C8A8CCBE</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AF8A98C0-F84D-FBF7-2637-923987B40586" name="Proveedor_PK">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>4F321D8E-1E22-2A8B-F8C5-4A4051503C77</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5EC4E410-E363-A390-3150-96FF08390A85"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

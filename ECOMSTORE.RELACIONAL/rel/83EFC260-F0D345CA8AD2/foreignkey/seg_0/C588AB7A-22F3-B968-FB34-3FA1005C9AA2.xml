@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C588AB7A-22F3-B968-FB34-3FA1005C9AA2" containerWithKeyObject="F7C223EA-0404-CE15-1744-80D8B31EDF61" localFKIndex="0278CABF-C50C-78AF-45D8-BDD1999CC2C7" name="Detalle_Pedido_Producto_FK">
+<sourceDDLFile>ECOMSTORE.ddl</sourceDDLFile>
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:21:15 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<importedID>05703807-C685-58B9-726F-723B479519EA</importedID>
+<referredTableLongName>Producto</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F1C7BF05-25AB-56F3-1B7F-E4C4021A7445</referredTableID>
+<keyObject>205B4AAF-3DA9-D68C-3430-A4B8988F9DC8</keyObject>
+<referredKeyID>205B4AAF-3DA9-D68C-3430-A4B8988F9DC8</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_producto</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

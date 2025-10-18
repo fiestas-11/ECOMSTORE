@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ECOMSTORE.RELACIONAL" id="D4098F3E-0068-AB1F-F2BF-9C358ED6A06C" version="3.5">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:20:34 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>D4098F3E-0068-AB1F-F2BF-9C358ED6A06C</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="E2CD9CCA-E545-CDF6-89F9-D6024D05B1BA">
+<designStoragePath>C:\ECOMSTORE</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

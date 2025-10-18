@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Factura_Pedido_FK" directorySegmentName="seg_0" id="CC063D8B-622F-9A2D-41FF-BC423FEA08C2">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:24:07 UTC</createdTime>
+<generatorID>F2FF7850-3406-A407-63D6-A816B4561207</generatorID>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<engineerTo>
+<item key="83EFC260-214C-74FD-DA73-F0D345CA8AD2" value="true"/>
+</engineerTo>
+<sourcePk>EEBB890F-8CBF-6FD1-94CC-111BCE34BEFE</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B8E4DB92-4083-2BA8-0B8E-2E8A0B790FAC</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>9E44AB42-F06E-B75B-4804-99F74B441732</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

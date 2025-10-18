@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Envio_Metodo_Envio_FK" directorySegmentName="seg_0" id="BD7E3A60-DD39-47F1-8D23-F9CA9D41AFD5">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:24:07 UTC</createdTime>
+<generatorID>44B21DE7-B5A3-84D5-AC54-4175603D8D1F</generatorID>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<engineerTo>
+<item key="83EFC260-214C-74FD-DA73-F0D345CA8AD2" value="true"/>
+</engineerTo>
+<sourcePk>C395FA8D-25FF-3717-7E3F-6905EE2E46B8</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E71502F1-1EE0-E406-05D7-C87F69F2E834</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>910FBBFB-84D6-FF43-FB2E-A98D1074D528</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

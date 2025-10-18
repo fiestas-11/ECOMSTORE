@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Direccion_Cliente_Cliente_FK" directorySegmentName="seg_0" id="66BE81C7-27CB-7146-AD67-75504263B356">
+<createdBy>Diego</createdBy>
+<createdTime>2025-10-18 22:24:07 UTC</createdTime>
+<generatorID>2A3542F9-1AC1-8E62-1D5D-4CE7017D2D12</generatorID>
+<ownerDesignName>ECOMSTORE.RELACIONAL</ownerDesignName>
+<engineerTo>
+<item key="83EFC260-214C-74FD-DA73-F0D345CA8AD2" value="true"/>
+</engineerTo>
+<sourcePk>7D3EC031-584B-CA1D-2C7B-AC370E8F79EF</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B0FA48B0-05E8-6C89-11C8-02F8421A8485</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>FFF33ED4-0D48-3034-09D8-4B80ECE9B114</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
